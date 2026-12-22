@@ -709,6 +709,10 @@ nav a:hover {
     margin-top: 20px;
 }
 
+a.buy-button {
+    display: none;
+}
+
 @keyframes scroll-testimonials {
   from {
     transform: translateX(0);
